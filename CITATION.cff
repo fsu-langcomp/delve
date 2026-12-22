@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-3204-3879"
   - family-names: "Ward"
     given-names: "Zina B."
-repository-code: "https://github.com/tjuzek/delve"
+repository-code: "https://github.com/fsu-langcomp/delve"
 preferred-citation:
   type: conference-paper
   title: "Why Does ChatGPT \"Delve\" So Much? Exploring the Sources of Lexical Overrepresentation in Large Language Models"
